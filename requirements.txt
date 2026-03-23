@@ -1,0 +1,15 @@
+# ─────────────────────────────────────────────────────────
+#  requirements.txt  –  RTX 3050 GPU optimized
+#
+#  TF 2.10.0 = last version with native Windows GPU support
+#
+#  Install:
+#    pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────
+
+tensorflow==2.10.0
+flask==2.3.3
+Werkzeug==2.3.7
+numpy==1.24.3
+Pillow==10.0.1
+opencv-python-headless==4.8.1.78

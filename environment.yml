@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────
+#  environment.yml  –  Anaconda environment
+#
+#  Create the environment:
+#    conda env create -f environment.yml
+#
+#  Activate:
+#    conda activate plant_disease
+#
+#  Then run the app:
+#    python train.py          # train first
+#    python app.py            # start web server
+# ─────────────────────────────────────────────────────────
+
+name: plant_disease
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  - pip:
+    - tensorflow==2.13.0
+    - flask==2.3.3
+    - Werkzeug==2.3.7
+    - numpy==1.24.3
+    - Pillow==10.0.1
+    - opencv-python-headless==4.8.1.78
